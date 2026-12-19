@@ -1,6 +1,6 @@
 {
   "title": "Shift Dashboard",
-  "lastSynced": "2026-12-19T09:13:12-05:00",
+  "lastSynced": "2026-12-19T10:40:37-05:00",
   "freeAstraysTotal": 42,
   "days": [
     {
@@ -142,8 +142,8 @@
         "start": 216,
         "rolled": 86
       },
-      "rhtkDate": "30th",
-      "cfdDate": "30th",
+      "rhtkDate": "1st",
+      "cfdDate": "1st",
       "staffing": 7,
       "pickGoalPercent": 100,
       "freeAstrays": 4
@@ -200,8 +200,8 @@
         "start": 153,
         "rolled": 153
       },
-      "rhtkDate": "27th",
-      "cfdDate": "27th",
+      "rhtkDate": "30th",
+      "cfdDate": "30th",
       "staffing": 6.5,
       "pickGoalPercent": 100,
       "freeAstrays": 12
@@ -229,8 +229,8 @@
         "start": 162,
         "rolled": 69
       },
-      "rhtkDate": "20th",
-      "cfdDate": "20th",
+      "rhtkDate": "23rd",
+      "cfdDate": "23rd",
       "staffing": 7,
       "pickGoalPercent": 100,
       "freeAstrays": 4

@@ -31,6 +31,7 @@ current={"scheduled":int(m.group(1)),"eme":int(m.group(2)),"workDate":m.group(3)
 old={}
 try:old={d["date"]:d for d in json.loads((root/"data.json").read_text())["days"]}
 except Exception:pass
+debrief={x["date"]:x for x in src.get("debriefs",[])}
 days=[]
 for sd in src.get("statusDays",[]):
     e={x["label"]:x for x in sd.get("entries",[])}
@@ -39,6 +40,11 @@ for sd in src.get("statusDays",[]):
     for lab,x in e.items():
         if lab.startswith("RHTK on"):rhtk=x.get("endValue") or x.get("startValue") or lab.split()[-1]
         if lab.startswith("CFD on"):cfd=x.get("endValue") or x.get("startValue") or lab.split()[-1]
+    # Debrief start/end dates are authoritative end-of-day dates (e.g. Dec 4
+    # 2026: RHTK/CFD started 27th, ended 30th; status-day snapshot end is null).
+    db=debrief.get(sd["date"],{})
+    if db.get("picksEnd"):rhtk=db["picksEnd"]
+    if db.get("cfdEnd"):cfd=db["cfdEnd"]
     d=sd["date"]; prior=old.get(d,{}).get("replens",{})
     split=current if d==src.get("dailyDay") else prior
     days.append({"date":d,
