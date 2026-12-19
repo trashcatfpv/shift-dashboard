@@ -1,7 +1,7 @@
 {
   "title": "Shift Dashboard",
-  "lastSynced": "2026-12-19T12:58:07-05:00",
-  "freeAstraysTotal": 45,
+  "lastSynced": "2026-12-19T12:58:35-05:00",
+  "freeAstraysTotal": 46,
   "days": [
     {
       "date": "2026-12-19",
@@ -34,7 +34,7 @@
       "cfdEnd": null,
       "staffing": 6.5,
       "pickGoalPercent": null,
-      "freeAstrays": 3
+      "freeAstrays": 4
     },
     {
       "date": "2026-12-18",
