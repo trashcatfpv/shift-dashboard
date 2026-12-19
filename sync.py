@@ -36,15 +36,24 @@ days=[]
 for sd in src.get("statusDays",[]):
     e={x["label"]:x for x in sd.get("entries",[])}
     def en(name):return e.get(name,{})
-    rhtk=cfd=None
-    for lab,x in e.items():
-        if lab.startswith("RHTK on"):rhtk=x.get("endValue") or x.get("startValue") or lab.split()[-1]
-        if lab.startswith("CFD on"):cfd=x.get("endValue") or x.get("startValue") or lab.split()[-1]
-    # Debrief start/end dates are authoritative end-of-day dates (e.g. Dec 4
-    # 2026: RHTK/CFD started 27th, ended 30th; status-day snapshot end is null).
+    # RHTK/CFD start AND end per day: progression is within-day end-start
+    # (Dec 4 2026: 27th->30th = +3, not +7 vs prior row). Status entries may
+    # contain stale duplicates; the last matching entry is the current one.
+    rhtk_start=rhtk_end=cfd_start=cfd_end=None
+    for x in sd.get("entries",[]):
+        lab=x.get("label","")
+        if lab.startswith("RHTK on"):
+            rhtk_start=x.get("startValue");rhtk_end=x.get("endValue") or (lab.split()[-1] if not rhtk_start else None)
+        if lab.startswith("CFD on"):
+            cfd_start=x.get("startValue");cfd_end=x.get("endValue") or (lab.split()[-1] if not cfd_start else None)
+    # Debrief start/end dates are authoritative (status snapshot may be stale/null).
     db=debrief.get(sd["date"],{})
-    if db.get("picksEnd"):rhtk=db["picksEnd"]
-    if db.get("cfdEnd"):cfd=db["cfdEnd"]
+    if db.get("picksStart"):rhtk_start=db["picksStart"]
+    if db.get("picksEnd"):rhtk_end=db["picksEnd"]
+    if db.get("cfdStart"):cfd_start=db["cfdStart"]
+    if db.get("cfdEnd"):cfd_end=db["cfdEnd"]
+    rhtk=rhtk_end or rhtk_start
+    cfd=cfd_end or cfd_start
     d=sd["date"]; prior=old.get(d,{}).get("replens",{})
     split=current if d==src.get("dailyDay") else prior
     days.append({"date":d,
@@ -52,7 +61,7 @@ for sd in src.get("statusDays",[]):
       "puts":{"start":num(en("Putaways waiting").get("startValue")),"end":num(en("Putaways waiting").get("endValue"))},
       "moves":{"start":num(en("Moves").get("startValue")),"end":num(en("Moves").get("endValue")),"completed":en("Moves").get("completedValue")},
       "stockPicks":{"start":stock.get(d,{}).get("count"),"rolled":stock.get(d,{}).get("endCount")},
-      "rhtkDate":rhtk,"cfdDate":cfd,"staffing":staff.get(d),"pickGoalPercent":pick.get(d),
+      "rhtkDate":rhtk,"rhtkStart":rhtk_start,"rhtkEnd":rhtk_end,"cfdDate":cfd,"cfdStart":cfd_start,"cfdEnd":cfd_end,"staffing":staff.get(d),"pickGoalPercent":pick.get(d),
       "freeAstrays":free.get(d,0 if d==src.get("dailyDay") else old.get(d,{}).get("freeAstrays"))})
 data={"title":"Shift Dashboard","lastSynced":datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-5))).isoformat(timespec="seconds"),"freeAstraysTotal":src.get("freeAstrayTotal"),"days":days}
 (root/"data.json").write_text(json.dumps(data,indent=2)+"\n")

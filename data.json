@@ -1,6 +1,6 @@
 {
   "title": "Shift Dashboard",
-  "lastSynced": "2026-12-19T10:40:37-05:00",
+  "lastSynced": "2026-12-19T11:11:24-05:00",
   "freeAstraysTotal": 42,
   "days": [
     {
@@ -27,7 +27,11 @@
         "rolled": null
       },
       "rhtkDate": "16th",
+      "rhtkStart": "16th",
+      "rhtkEnd": null,
       "cfdDate": "15th",
+      "cfdStart": "15th",
+      "cfdEnd": null,
       "staffing": 6.5,
       "pickGoalPercent": null,
       "freeAstrays": 0
@@ -56,7 +60,11 @@
         "rolled": 0
       },
       "rhtkDate": "14th",
+      "rhtkStart": "14th",
+      "rhtkEnd": null,
       "cfdDate": "13th",
+      "cfdStart": "13th",
+      "cfdEnd": null,
       "staffing": 5,
       "pickGoalPercent": 100,
       "freeAstrays": 0
@@ -85,7 +93,11 @@
         "rolled": 0
       },
       "rhtkDate": "9th",
+      "rhtkStart": "7th",
+      "rhtkEnd": "9th",
       "cfdDate": "7th",
+      "cfdStart": "7th",
+      "cfdEnd": "7th",
       "staffing": 5,
       "pickGoalPercent": 100,
       "freeAstrays": 3
@@ -114,7 +126,11 @@
         "rolled": 61
       },
       "rhtkDate": "7th",
+      "rhtkStart": "4th",
+      "rhtkEnd": "7th",
       "cfdDate": "6th",
+      "cfdStart": "5th",
+      "cfdEnd": "6th",
       "staffing": 4,
       "pickGoalPercent": 100,
       "freeAstrays": 9
@@ -143,7 +159,11 @@
         "rolled": 86
       },
       "rhtkDate": "1st",
+      "rhtkStart": "30th",
+      "rhtkEnd": "1st",
       "cfdDate": "1st",
+      "cfdStart": "30th",
+      "cfdEnd": "1st",
       "staffing": 7,
       "pickGoalPercent": 100,
       "freeAstrays": 4
@@ -172,7 +192,11 @@
         "rolled": 109
       },
       "rhtkDate": "30th",
+      "rhtkStart": "30th",
+      "rhtkEnd": "30th",
       "cfdDate": "30th",
+      "cfdStart": "30th",
+      "cfdEnd": "30th",
       "staffing": 5.5,
       "pickGoalPercent": 100,
       "freeAstrays": 4
@@ -201,7 +225,11 @@
         "rolled": 153
       },
       "rhtkDate": "30th",
+      "rhtkStart": "27th",
+      "rhtkEnd": "30th",
       "cfdDate": "30th",
+      "cfdStart": "27th",
+      "cfdEnd": "30th",
       "staffing": 6.5,
       "pickGoalPercent": 100,
       "freeAstrays": 12
@@ -230,7 +258,11 @@
         "rolled": 69
       },
       "rhtkDate": "23rd",
+      "rhtkStart": "20th",
+      "rhtkEnd": "23rd",
       "cfdDate": "23rd",
+      "cfdStart": "20th",
+      "cfdEnd": "23rd",
       "staffing": 7,
       "pickGoalPercent": 100,
       "freeAstrays": 4
@@ -259,7 +291,11 @@
         "rolled": 0
       },
       "rhtkDate": "20th",
+      "rhtkStart": "20th",
+      "rhtkEnd": "20th",
       "cfdDate": "20th",
+      "cfdStart": "20th",
+      "cfdEnd": "20th",
       "staffing": 5.5,
       "pickGoalPercent": 100,
       "freeAstrays": 4
@@ -288,7 +324,11 @@
         "rolled": 0
       },
       "rhtkDate": "20th",
+      "rhtkStart": "19th",
+      "rhtkEnd": "20th",
       "cfdDate": "20th",
+      "cfdStart": "20th",
+      "cfdEnd": "20th",
       "staffing": 3,
       "pickGoalPercent": 100,
       "freeAstrays": 2
