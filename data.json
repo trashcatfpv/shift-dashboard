@@ -1,40 +1,73 @@
 {
   "title": "Shift Dashboard",
-  "lastSynced": "2026-12-19T12:58:35-05:00",
-  "freeAstraysTotal": 46,
+  "lastSynced": "2026-12-26T08:55:23-05:00",
+  "freeAstraysTotal": 48,
   "days": [
+    {
+      "date": "2026-12-26",
+      "replens": {
+        "start": 487,
+        "end": null,
+        "completed": null,
+        "scheduled": 487,
+        "eme": 115,
+        "workDate": "Dec 14"
+      },
+      "puts": {
+        "start": 40,
+        "end": null
+      },
+      "moves": {
+        "start": 87,
+        "end": null,
+        "completed": null
+      },
+      "stockPicks": {
+        "start": 300,
+        "rolled": null
+      },
+      "rhtkDate": "21st",
+      "rhtkStart": "21st",
+      "rhtkEnd": null,
+      "cfdDate": "21st",
+      "cfdStart": "21st",
+      "cfdEnd": null,
+      "staffing": null,
+      "pickGoalPercent": null,
+      "freeAstrays": 0
+    },
     {
       "date": "2026-12-19",
       "replens": {
         "start": 614,
-        "end": null,
-        "completed": null,
+        "end": 716,
+        "completed": 43,
         "scheduled": 614,
         "eme": 53,
         "workDate": "Dec 13"
       },
       "puts": {
         "start": 260,
-        "end": null
+        "end": 341
       },
       "moves": {
         "start": 11,
-        "end": null,
-        "completed": null
+        "end": 0,
+        "completed": 21
       },
       "stockPicks": {
         "start": 223,
-        "rolled": null
+        "rolled": 8
       },
-      "rhtkDate": "16th",
+      "rhtkDate": "17th",
       "rhtkStart": "16th",
-      "rhtkEnd": null,
-      "cfdDate": "15th",
+      "rhtkEnd": "17th",
+      "cfdDate": "17th",
       "cfdStart": "15th",
-      "cfdEnd": null,
+      "cfdEnd": "17th",
       "staffing": 6.5,
-      "pickGoalPercent": null,
-      "freeAstrays": 4
+      "pickGoalPercent": 100,
+      "freeAstrays": 6
     },
     {
       "date": "2026-12-18",
